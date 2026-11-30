@@ -4,10 +4,24 @@
     <title>blog on Benoit Fauve</title>
     <link>https://benoitfauve.github.io/categories/blog/</link>
     <description>Recent content in blog on Benoit Fauve</description>
-    <generator>Hugo -- 0.170.0</generator>
+    <generator>Hugo -- 0.170.1</generator>
     <language>en-us</language>
-    <lastBuildDate>Fri, 06 Nov 2026 09:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:34:00 +0000</lastBuildDate>
     <atom:link href="https://benoitfauve.github.io/categories/blog/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Roman roads: from a glowing map to a web app and network maths</title>
+      <link>https://benoitfauve.github.io/posts/2026-11-viae-roman-roads-webapp/</link>
+      <pubDate>Mon, 30 Nov 2026 20:34:00 +0000</pubDate>
+      <guid>https://benoitfauve.github.io/posts/2026-11-viae-roman-roads-webapp/</guid>
+      <description>&lt;p&gt;A few years ago I came across a map on social media: the roads of the Roman Empire, with fancy light and glow visualisation. It was shared by &lt;a href=&#34;https://bsky.app/profile/simongerman600.bsky.social&#34;&gt;@simongerman600&lt;/a&gt;, who posts a lot of nice maps: on X back in October 2023, and still on Bluesky, where I recommend a follow. I later found out it was made by &lt;a href=&#34;https://x.com/researchremora/status/1710725613202378943/photo/1&#34;&gt;@researchremora&lt;/a&gt;, and that it had been discussed on Reddit, Instagram and &lt;a href=&#34;https://brilliantmaps.com/roads-of-the-roman-empire/&#34;&gt;Brilliant Maps&lt;/a&gt;.&lt;/p&gt;
+&lt;a class=&#34;linkcard&#34; href=&#34;https://brilliantmaps.com/roads-of-the-roman-empire/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;img class=&#34;lc-img&#34; src=&#34;https://brilliantmaps.com/wp-content/uploads/roman-roads-1024x768.jpg&#34; alt=&#34;&#34; loading=&#34;lazy&#34; referrerpolicy=&#34;no-referrer&#34;&gt;
+  &lt;span class=&#34;lc-body&#34;&gt;
+    &lt;span class=&#34;lc-title&#34;&gt;Map Of The Roads Of The Roman Empire in 200AD&lt;/span&gt;&lt;span class=&#34;lc-desc&#34;&gt;The map by @researchremora, as shared on Brilliant Maps.&lt;/span&gt;&lt;span class=&#34;lc-site&#34;&gt;brilliantmaps.com&lt;/span&gt;
+  &lt;/span&gt;
+&lt;/a&gt;
+
+&lt;p&gt;Looking closer at the map, I noticed uneven density of roads, with Greece the extreme case: no roads at all. I also saw many roads south of Paris, near where I grew up. Locals there call some dirt tracks &amp;ldquo;la voie romaine&amp;rdquo;. Those tracks, joined by stretches of B roads (routes départementales), trace a near straight line between Chartres and Orléans. I wanted to look at those roads in more detail, and check if any of them fit.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Back from the past: Audio denoising demo</title>
       <link>https://benoitfauve.github.io/posts/2026-10-17-back-from-the-past-spectral-subtraction/</link>

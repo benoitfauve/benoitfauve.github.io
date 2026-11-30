@@ -4,21 +4,42 @@
     <title>Tags on Benoit Fauve</title>
     <link>https://benoitfauve.github.io/tags/</link>
     <description>Recent content in Tags on Benoit Fauve</description>
-    <generator>Hugo -- 0.170.0</generator>
+    <generator>Hugo -- 0.170.1</generator>
     <language>en-us</language>
-    <lastBuildDate>Fri, 06 Nov 2026 09:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:34:00 +0000</lastBuildDate>
     <atom:link href="https://benoitfauve.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>coding-agent</title>
       <link>https://benoitfauve.github.io/tags/coding-agent/</link>
-      <pubDate>Sat, 17 Oct 2026 09:00:00 +0000</pubDate>
+      <pubDate>Mon, 30 Nov 2026 20:34:00 +0000</pubDate>
       <guid>https://benoitfauve.github.io/tags/coding-agent/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>gis</title>
+      <link>https://benoitfauve.github.io/tags/gis/</link>
+      <pubDate>Mon, 30 Nov 2026 20:34:00 +0000</pubDate>
+      <guid>https://benoitfauve.github.io/tags/gis/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>maps</title>
+      <link>https://benoitfauve.github.io/tags/maps/</link>
+      <pubDate>Mon, 30 Nov 2026 20:34:00 +0000</pubDate>
+      <guid>https://benoitfauve.github.io/tags/maps/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>network-science</title>
+      <link>https://benoitfauve.github.io/tags/network-science/</link>
+      <pubDate>Mon, 30 Nov 2026 20:34:00 +0000</pubDate>
+      <guid>https://benoitfauve.github.io/tags/network-science/</guid>
       <description></description>
     </item>
     <item>
       <title>side-project</title>
       <link>https://benoitfauve.github.io/tags/side-project/</link>
-      <pubDate>Sat, 17 Oct 2026 09:00:00 +0000</pubDate>
+      <pubDate>Mon, 30 Nov 2026 20:34:00 +0000</pubDate>
       <guid>https://benoitfauve.github.io/tags/side-project/</guid>
       <description></description>
     </item>
