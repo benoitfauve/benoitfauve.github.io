@@ -4,9 +4,9 @@
     <title>Projects on Benoit Fauve</title>
     <link>https://benoitfauve.github.io/projects/</link>
     <description>Recent content in Projects on Benoit Fauve</description>
-    <generator>Hugo -- 0.171.0</generator>
+    <generator>Hugo -- 0.172.1</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:00:00 +0000</lastBuildDate>
     <atom:link href="https://benoitfauve.github.io/projects/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Audio denoising demo</title>
@@ -28,6 +28,27 @@
       <pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
       <guid></guid>
       <description>Turn an image into Vasarely-style Op Art: parallel lines that bend with brightness, in the browser.</description>
+    </item>
+    <item>
+      <title>Viae Romanae</title>
+      <link></link>
+      <pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
+      <guid></guid>
+      <description>The Roman road network as a lit relief map, rendered in Python from the Itiner-e records: a poster and two squares.</description>
+    </item>
+    <item>
+      <title>Life in the UK: study notes</title>
+      <link></link>
+      <pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
+      <guid></guid>
+      <description>Notes from preparing for the Life in the UK test: one map with seven themes, a printable timeline and cheat sheets.</description>
+    </item>
+    <item>
+      <title>Vertical LED</title>
+      <link></link>
+      <pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
+      <guid></guid>
+      <description>An idea in progress&amp;hellip;</description>
     </item>
   </channel>
 </rss>
